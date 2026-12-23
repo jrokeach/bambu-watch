@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+*.log
+config.json
+state.json
+frames/
